@@ -1,7 +1,13 @@
-/**
- * @file pomodoro.cpp
- * @brief Pomodoro - work/break interval timer
+/* ⬡ CK42X · ck42x.com
+ * pomodoro.cpp: pomodoro work/break interval timer implementation
+ * gold on black. sting once.
  */
+
+// WHY: implementation of C++ Pomodoro timer module for Bruce firmware
+// INVARIANT: timer state machine transitions correctly between work and break phases
+// SAFETY: input checks prevent buffer overflows and out-of-bounds index values
+// TRAP: display updates are throttled to prevent SPI bus saturation
+// SEE: Bruce display and audio APIs
 
 #include "pomodoro.h"
 #include "core/display.h"

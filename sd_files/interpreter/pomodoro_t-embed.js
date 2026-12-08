@@ -1,6 +1,14 @@
-// Pomodoro for Bruce (T-Embed CC1101) - userspace BJS script
-// Controls: encoder rotate = NEXT/PREV, encoder press = SEL, side button = ESC
-// During a phase: SEL = pause/resume, NEXT = skip to next phase, ESC = exit
+/* oxlint-disable */
+/* ⬡ CK42X · ck42x.com
+ * pomodoro-bjs: userspace pomodoro timer script for Bruce
+ * gold on black. sting once.
+ */
+
+// WHY: userspace bjs timer state machine
+// INVARIANT: phase duration bounds remain within configured min/max
+// SAFETY: prevents negative time values on elapsed calculations
+// TRAP: encoder events must be polled continuously in loop
+// SEE: Bruce BJS interpreter documentation
 
 var display = require('display');
 var keyboard = require('keyboard');
