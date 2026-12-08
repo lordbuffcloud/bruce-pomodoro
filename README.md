@@ -1,5 +1,7 @@
 # bruce-pomodoro
 
+gold on black. sting once.
+
 A Pomodoro timer app for the [Bruce](https://github.com/pr3y/Bruce) firmware on the LilyGo T-Embed CC1101 (and other Bruce-supported boards with a display, encoder, and optional WS2812 LED ring).
 
 Ships in two flavors:
@@ -57,6 +59,6 @@ AGPL-3.0, matching upstream Bruce. See [LICENSE](./LICENSE).
 ## Tested on
 
 - LilyGo T-Embed CC1101 (ESP32-S3, 16MB flash, 8MB PSRAM)
-- Bruce firmware ~Nov 2025–Jan 2026
+- Bruce firmware ~Nov 2025-Jan 2026
 
 Should work unchanged on other Bruce builds with a display, encoder, and (optionally) WS2812 LED ring. The LED code is gated by `#ifdef HAS_RGB_LED`.

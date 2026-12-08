@@ -1,7 +1,13 @@
-/**
- * @file pomodoro.h
- * @brief Pomodoro - work/break interval timer
+/* ⬡ CK42X · ck42x.com
+ * pomodoro.h: pomodoro work/break interval timer declarations
+ * gold on black. sting once.
  */
+
+// WHY: header defining Pomodoro timer class and state structures
+// INVARIANT: private methods encapsulate all timer graphics and logic
+// SAFETY: prevents unsafe memory access by keeping state encapsulated
+// TRAP: timer relies on global Bruce config and tft globals
+// SEE: Bruce module conventions
 
 #ifndef __POMODORO_H__
 #define __POMODORO_H__
